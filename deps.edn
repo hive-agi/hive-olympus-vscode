@@ -20,4 +20,11 @@
                            io.github.hive-agi/hive-vessel {:mvn/version "0.2.3"}
                            org.clojure/data.json {:mvn/version "2.5.2"}}
               :jvm-opts ["-Xmx1g"]
-              :main-opts ["-m" "hive-olympus-vscode.real-host"]}}}
+              :main-opts ["-m" "hive-olympus-vscode.real-host"]}
+
+  ;; Release tasks (clojure -T:build <task>): coordinates in version.edn,
+  ;; the version floor in VERSION. release.yml drives verify-license, bump
+  ;; and deploy.
+  :build {:deps {io.github.hive-agi/hive-build {:mvn/version "0.3.5"}}
+          :jvm-opts ["-Xmx1g"]
+          :ns-default hive-build.api}}}
