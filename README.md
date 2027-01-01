@@ -1,5 +1,14 @@
 # hive-olympus-vscode
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-olympus-vscode.svg)](https://clojars.org/io.github.hive-agi/hive-olympus-vscode)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-olympus-vscode)](https://cljdoc.org/d/io.github.hive-agi/hive-olympus-vscode/CURRENT)
+[![release](https://github.com/hive-agi/hive-olympus-vscode/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-olympus-vscode/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 Olympus in VS Code. This brick has no code: it is one manifest that mounts
 `hive-olympus.harness/addon-ctor` with `{:olympus/host "hive.vscode"}`. The
 core (`hive.olympus`) renders the agent grid as one `:ui/show-panel` per tab.
